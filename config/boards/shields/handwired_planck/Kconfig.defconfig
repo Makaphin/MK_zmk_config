@@ -1,0 +1,6 @@
+if SHIELD_HANDWIRED_PLANCK
+
+config ZMK_KEYBOARD_NAME
+    default "MK_40_Wireless"
+
+endif
